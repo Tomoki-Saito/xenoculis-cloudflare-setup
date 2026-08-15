@@ -179,3 +179,8 @@ laravel/
 
 # Wrangler の環境変数
 .dev.vars
+
+# bun リポジトリのため他 PM のロックファイルを無視 (ローカルツールが誤生成することがある)
+pnpm-lock.yaml
+package-lock.json
+yarn.lock

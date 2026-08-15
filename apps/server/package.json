@@ -6,18 +6,18 @@
     "typecheck": "tsc --noEmit -p tsconfig.json"
   },
   "dependencies": {
-    "@clerk/backend": "^2.29.2",
-    "@hono/clerk-auth": "^3.1.0",
-    "@hono/swagger-ui": "^0.5.3",
-    "@hono/zod-openapi": "^1.2.0",
+    "@clerk/backend": "^3.16.6",
+    "@hono/clerk-auth": "^3.1.1",
+    "@hono/swagger-ui": "^0.6.1",
+    "@hono/zod-openapi": "^1.6.0",
     "@xenoculis-monorepo/db": "workspace:*",
-    "drizzle-orm": "^0.45.1",
-    "hono": "^4.11.4",
-    "zod": "^4.3.5"
+    "drizzle-orm": "^0.45.2",
+    "hono": "^4.13.2",
+    "zod": "^4.4.3"
   },
   "devDependencies": {
-    "@cloudflare/workers-types": "^4.20260116.0",
-    "typescript": "5.9.3",
-    "wrangler": "^4.59.2"
+    "@cloudflare/workers-types": "^5.20260815.1",
+    "typescript": "7.0.2",
+    "wrangler": "^4.123.0"
   }
 }

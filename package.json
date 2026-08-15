@@ -2,7 +2,10 @@
   "name": "cloudflare-fullstack-template",
   "version": "1.0.0",
   "private": true,
-  "workspaces": ["apps/*", "packages/*"],
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
   "scripts": {
     "dev": "bun --filter '*' dev",
     "typecheck": "bun run --filter '*' typecheck",
@@ -13,11 +16,17 @@
     "test:e2e:ui": "playwright test --ui"
   },
   "devDependencies": {
-    "@biomejs/biome": "^2.3.11",
-    "@libsql/client": "^0.17.0",
-    "@playwright/test": "^1.57.0",
-    "@vitest/coverage-v8": "^4.0.17",
-    "typescript": "5.9.3",
-    "vitest": "^4.0.17"
-  }
+    "@biomejs/biome": "^2.5.8",
+    "@libsql/client": "^0.17.4",
+    "@playwright/test": "^1.62.1",
+    "@vitest/coverage-v8": "^4.1.10",
+    "typescript": "7.0.2",
+    "vitest": "^4.1.10"
+  },
+  "trustedDependencies": [
+    "@clerk/shared",
+    "@swc/core",
+    "esbuild",
+    "workerd"
+  ]
 }
