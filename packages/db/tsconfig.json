@@ -8,7 +8,9 @@
     // コンパイル結果の出力先ディレクトリ (dist フォルダに型定義ファイルを出力)
     "outDir": "./dist",
     // パッケージのルートをソースルートとする （schemas, constants, index.ts が直下にあるため）
-    "rootDir": "./"
+    "rootDir": "./",
+    // drizzle.config.local.ts が Node.js の fs モジュールを使用するため
+    "types": ["node"]
   },
   "include": [
     "schemas/**/*.ts",

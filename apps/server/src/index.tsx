@@ -48,8 +48,11 @@ app.use(
 /**
  * Routes
  */
-app.openapi(routes.healthRoute, handlers.healthHandler)
-app.openapi(routes.getMeRoute, handlers.getMeHandler)
+// Hono RPC で型が蓄積されるよう、ルート登録はチェーン式で行い typeof を export する
+// (文として個別に登録すると typeof app にルート型が乗らず、クライアントの hc<> が unknown になる)
+const apiRoutes = app
+  .openapi(routes.healthRoute, handlers.healthHandler)
+  .openapi(routes.getMeRoute, handlers.getMeHandler)
 
 /**
  * Swagger UI
@@ -57,6 +60,6 @@ app.openapi(routes.getMeRoute, handlers.getMeHandler)
 app.doc('/docs/json', { openapi: openApiVersion, info: { version, title, description } })
 app.get('/docs', swaggerUI({ url: '/docs/json', title: `${title} - Swagger UI` }))
 
-export type ApiRoutes = typeof app
+export type ApiRoutes = typeof apiRoutes
 
 export default { fetch: app.fetch }

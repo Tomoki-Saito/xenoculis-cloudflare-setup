@@ -7,11 +7,11 @@
     "jsx": "react-jsx",
     "moduleDetection": "force",
     "noEmit": true,
-    "baseUrl": "../..",
+    // baseUrl は TS6 で非推奨・TS7 で廃止のため使わない (paths はこのファイルの位置からの相対で解決される)
     "paths": {
-      "@xenoculis-monorepo/db": ["packages/db/index.ts"],
-      "@xenoculis-monorepo/db/*": ["packages/db/*"],
-      "@xenoculis-monorepo/server": ["apps/server/src/index.tsx"]
+      "@xenoculis-monorepo/db": ["../../packages/db/index.ts"],
+      "@xenoculis-monorepo/db/*": ["../../packages/db/*"],
+      "@xenoculis-monorepo/server": ["../../apps/server/src/index.tsx"]
     }
   },
   "include": ["src/**/*.ts", "src/**/*.tsx"]

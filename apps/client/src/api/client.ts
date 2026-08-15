@@ -1,8 +1,8 @@
 import type { ApiRoutes } from '@xenoculis-monorepo/server'
 import { hc } from 'hono/client'
-import { CLOUDFLARE_API_URL } from '../config'
+import { API_URL } from '../config'
 
-const baseUrl = import.meta.env.DEV ? '/api/' : CLOUDFLARE_API_URL
+const baseUrl = import.meta.env.DEV ? '/api/' : API_URL
 
 /**
  * バックエンド API クライアント

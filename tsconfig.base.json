@@ -1,12 +1,12 @@
 {
   "compilerOptions": {
-    "baseUrl": ".",
+    // baseUrl は TS6 で非推奨・TS7 で廃止のため使わない (paths は tsconfig の位置からの相対で解決される)
     "paths": {
-      "@xenoculis-monorepo/db": ["packages/db/index.ts"],
-      "@xenoculis-monorepo/db/*": ["packages/db/*"],
-      "@xenoculis-monorepo/db/schemas": ["packages/db/schemas/index.ts"],
-      "@xenoculis-monorepo/db/schemas/*": ["packages/db/schemas/*"],
-      "@xenoculis-monorepo/server": ["apps/server/src/index.tsx"]
+      "@xenoculis-monorepo/db": ["./packages/db/index.ts"],
+      "@xenoculis-monorepo/db/*": ["./packages/db/*"],
+      "@xenoculis-monorepo/db/schemas": ["./packages/db/schemas/index.ts"],
+      "@xenoculis-monorepo/db/schemas/*": ["./packages/db/schemas/*"],
+      "@xenoculis-monorepo/server": ["./apps/server/src/index.tsx"]
     },
     "target": "ES2023",
     "module": "ESNext",
